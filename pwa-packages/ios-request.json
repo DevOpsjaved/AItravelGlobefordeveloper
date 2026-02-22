@@ -1,0 +1,11 @@
+{
+  "name": "AITravelglobe",
+  "bundleId": "com.aitravelglobe.app",
+  "url": "https://globetrotter-app-6.preview.emergentagent.com",
+  "imageUrl": "https://globetrotter-app-6.preview.emergentagent.com/icons/icon-512x512.png",
+  "splashColor": "#ffffff",
+  "progressBarColor": "#d4a853",
+  "statusBarColor": "#d4a853",
+  "permittedUrls": [],
+  "manifestUrl": "https://globetrotter-app-6.preview.emergentagent.com/manifest.json"
+}

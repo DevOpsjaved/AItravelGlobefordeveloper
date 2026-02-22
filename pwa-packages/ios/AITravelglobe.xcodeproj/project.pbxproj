@@ -1,0 +1,12 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {
+    };
+    objectVersion = 56;
+    objects = {
+        /* Project Configuration - Open in Xcode on Mac to build */
+        /* This is a PWA wrapper project for AITravelglobe */
+    };
+    rootObject = "PROJECT_ROOT";
+}

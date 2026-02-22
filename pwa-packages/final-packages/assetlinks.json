@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.aitravelglobe.app",
+        "sha256_cert_fingerprints": ["AA:9C:8A:01:5E:5B:8F:E8:1E:61:D4:AA:D1:85:EE:FF:06:51:18:BC:9F:71:17:9D:FE:0C:FB:A5:69:57:5B:5C"]
+      }
+    }]

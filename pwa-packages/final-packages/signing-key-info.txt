@@ -1,0 +1,10 @@
+Keep this file and signing.keystore in a safe place. You'll need these files if you want to upload future versions of your PWA to the Google Play Store.
+
+Key store file: signing.keystore
+Key store password: 0eT8UgGRH_BN
+Key alias: aitravelglobe-key
+Key password: 0eT8UgGRH_BN
+Signer's full name: AITravelglobe Dev
+Signer's organization: AITravelglobe
+Signer's organizational unit: Development
+Signer's country code: US
